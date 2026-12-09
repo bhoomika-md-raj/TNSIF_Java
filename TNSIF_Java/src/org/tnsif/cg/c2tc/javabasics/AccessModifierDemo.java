@@ -25,6 +25,5 @@ public class AccessModifierDemo extends KIA_AirBags{ // extends create inheritan
 		AccessModifierDemo no_air = new AccessModifierDemo();
 		no_air.No_AirBags();
 		
-		
 	}
 }
