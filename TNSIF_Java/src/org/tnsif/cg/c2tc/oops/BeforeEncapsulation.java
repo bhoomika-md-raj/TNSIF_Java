@@ -8,7 +8,11 @@ class Employee{
 	
 	
 	void display() {
-		System.out.println("Name : "+);
+		
+		System.out.println("Employee Name : "+ name);
+		System.out.println("Employee ID : "+ id);
+		System.out.println("Employee Salary : "+salary);
+		
 	}
 }
 public class BeforeEncapsulation {
@@ -19,6 +23,10 @@ public class BeforeEncapsulation {
 		emp.name = "Ram";
 		emp.id = 125;
 		emp.salary = 50000;
+		
+		emp.salary = 25000; 
+		
+		emp.display();
 		
 		
 
