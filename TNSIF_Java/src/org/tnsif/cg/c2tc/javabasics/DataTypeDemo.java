@@ -9,7 +9,7 @@ public class DataTypeDemo {
 		double price = 299.99;
 		boolean isDelivered = false;
 		char rating = 'A';
-		float Deliverydistance = 5.3f;
+		float deliveryDistance = 5.3f;
 		long deliveryBoyMobile = 9876534545L;
 		byte deliveryTime = 45;
 		short restaurantID = 12;
@@ -29,7 +29,7 @@ public class DataTypeDemo {
 			System.out.println(" -"+ item);
 		}
 		System.out.println("Total price : "+ price);
-		System.out.println("Delivery Distance : "+ Deliverydistance);
+		System.out.println("Delivery Distance : "+ deliveryDistance);
 		System.out.println("Expected Date : " + deliveryTime);
 		System.out.println("Is Deliverd : " + isDelivered);
 		System.out.println("Rating : "+ rating);

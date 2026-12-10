@@ -2,11 +2,12 @@ package org.tnsif.cg.c2tc.oops;
 
 public class ObjectDemo_FoodItem {
 
-		//variable
+		//variable -> Properties
 		String name;
 		double price;
 		String category;
 		
+		//Methods -> Behavior
 		void displayDetails()
 		{
 			System.out.println("Food Name : " + name);

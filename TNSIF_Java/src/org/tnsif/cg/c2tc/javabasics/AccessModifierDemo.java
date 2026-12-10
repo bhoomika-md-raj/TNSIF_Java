@@ -16,7 +16,7 @@ public class AccessModifierDemo extends KIA_AirBags{ // extends create inheritan
 		
 		
 		//KIA_AirBags no_air = new KIA_AirBags();
-		//no_air.No_AirBags(); -> protected, access only within same package
+		//no_air.No_AirBags(); -> protected, access only within same package, to access outside we need to use extends (subclass)
 		//we need to use extends to create inheritance to access protected
 		
 //		KIA_SpeedLimit mileage = new KIA_SpeedLimit();
