@@ -10,7 +10,7 @@ class PUBGPlayer
 	PUBGPlayer() { //default constructor
 		
 		playerId = playerId;
-		playerName = playerName;
+		playerName = "Guest";
 		playerType = playerType;
 		health = health;
 	}

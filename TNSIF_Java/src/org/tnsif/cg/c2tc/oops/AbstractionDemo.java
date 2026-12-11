@@ -1,13 +1,13 @@
 package org.tnsif.cg.c2tc.oops;
 
-abstract class ATM { // any class contains abstract method , class has abstract
+abstract class ATM { // any class contains abstract method , class has to be abstract
 	
 	void welcomeMessage() //concrete method
 	 {
 		 System.out.println("Welcome to the ATM");
 	 }
 	 
-	 abstract void insertCard(); //abstract
+	 abstract void insertCard(); //abstract method
 	 abstract void enterPin();
 	 abstract void withDraw();
 	 abstract void checkBalance();
@@ -16,7 +16,7 @@ abstract class ATM { // any class contains abstract method , class has abstract
 
 class SBI extends ATM{   // extends to make connection with abstract class
 	
- // r click + source + override implementation
+ //right click -> source (Alt + Shift + S) -> override/implement methods -> to generate override methods
 
 	@Override
 	void insertCard() {
@@ -54,7 +54,7 @@ public class AbstractionDemo {
 		sbi.insertCard();
 		sbi.enterPin();
 		sbi.withDraw();
-		sbi.welcomeMessage();
+		sbi.checkBalance();
 
 	}
 

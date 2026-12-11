@@ -6,6 +6,8 @@ class Employee1{
 	private int employeeId;
 	private double salary;
 	
+	// right click -> source  or (Alt + Shift + S) -> Generate getters and setters methods
+	
 	public void setName(String name) {
 		this.name = name;
 	}
