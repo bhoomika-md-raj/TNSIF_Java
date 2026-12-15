@@ -1,6 +1,6 @@
 package org.tnsif.cg.c2tc.practice;
 
-	class Person1 {
+	class Person5 {
 	String name = "Bhoomi";
 	
 	void displayDetails() {
@@ -8,13 +8,14 @@ package org.tnsif.cg.c2tc.practice;
 	}
 }
 
-	class Student extends Person1{
+	class Student extends Person5{
 		int rollNo = 41;
 
 		@Override
 		void displayDetails() {
 			super.displayDetails();
 			System.out.println(rollNo);
+			System.out.println("--------");
 		}
 		
 		
@@ -26,7 +27,7 @@ public class InheritancePractice {
 		Student std = new Student();
 		std.displayDetails();
 		
-		Person p = new Person();
+		Person5 p = new Person5();
 		p.displayDetails();
 		
 	}
