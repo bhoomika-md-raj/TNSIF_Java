@@ -1,6 +1,6 @@
 package org.tnsif.cg.c2tc.practice;
 
-	class Person {
+	class Person1 {
 	String name = "Bhoomi";
 	
 	void displayDetails() {
@@ -8,7 +8,7 @@ package org.tnsif.cg.c2tc.practice;
 	}
 }
 
-	class Student extends Person{
+	class Student extends Person1{
 		int rollNo = 41;
 
 		@Override
