@@ -6,6 +6,7 @@ import java.io.IOException;
 public class BufferedReaderDemo {
 
 	public static void main(String[] args) throws IOException {
+		
 		//BufferedReader br = new BufferedReader(new FileReader("C:\\Users\\Dell\\Desktop\\summary.txt"));
 		BufferedReader br = new BufferedReader(new FileReader("C:\\Users\\Dell\\Desktop\\demo.txt"));
 		
