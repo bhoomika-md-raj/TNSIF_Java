@@ -1,5 +1,8 @@
 package org.tnsif.cg.c2tc.multipleinheritance;
 
+//Multiple inheritance Demo2
+//Diamond Problem
+
 interface PaymentService{
 	default void transactionDetails() {
 		System.out.println("Payment Service");
@@ -34,7 +37,7 @@ class PhonePe implements BankAccount, UPIPayment {
 }
 
 
-public class DiamondProblem {
+public class MultipleInheitanceDemo2DiamondProblem {
 
 	public static void main(String[] args) {
 		PhonePe pp = new PhonePe();
