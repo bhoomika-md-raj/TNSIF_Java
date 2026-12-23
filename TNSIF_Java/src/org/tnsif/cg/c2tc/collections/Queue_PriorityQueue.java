@@ -42,8 +42,10 @@ System.out.println("================");
 		
 		//2, 6, 5, 10 -> binary key, it depends on the system
 		
-		//head of the priority has least element -> Head
-		//tail of the priority has greatest element -> Head
+		//head of the priority has least element -> Highest priority  
+		//tail of the priority has highest element -> Lowest priority                            
+		
+		//highest priority(lowest element) -> remove first
 		
 		System.out.println(qp2);
 		

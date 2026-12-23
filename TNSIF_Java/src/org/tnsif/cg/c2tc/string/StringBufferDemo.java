@@ -27,6 +27,7 @@ public class StringBufferDemo {
 		{
 			System.out.println(e);
 		}
+		
 	System.out.println("Final stringbuffer\n"+ buffer.toString());
 	
 	//Threads will get allocated based o the memory available

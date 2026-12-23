@@ -10,10 +10,10 @@ public class HashSetDemo {
 		set.add("Apple");
 		set.add("Banana");
 		set.add("Cherry");
-		set.add(null);
+		set.add(null); // only allow only one null value 
 		set.add("Apple");//no duplicate
 		                 //no order guarantee
-		set.add(null);
+		set.add(null); //-> Hashset : [null, Apple, Cherry, Banana]
 		
 		System.out.println("Hashset : "+ set);
 	}
